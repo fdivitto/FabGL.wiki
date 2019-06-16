@@ -6,3 +6,4 @@ This board has two PS/2 ports (mouse and keyboard) and a VGA out with 64 colours
 ![](http://www.fabglib.org/images/TTGO-VGA32-2.png)
 ![](http://www.fabglib.org/images/TTGO-VGA32-3.png)
 ![](http://www.fabglib.org/images/TTGO-VGA32-4.png)
+![](http://www.fabglib.org/images/TTGO-VGA32.png)
