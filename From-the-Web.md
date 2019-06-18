@@ -1,0 +1,3 @@
+### [HACKADAY - FABGL HAS EVERYTHING YOU NEED TO WRITE GAMES FOR THE ESP32](https://hackaday.com/2019/04/17/fabgl-has-everything-you-need-to-write-games-for-the-esp32/)
+### [HACKSTER - FabGL Turns Your ESP32 Into a VGA Gaming Platform](https://blog.hackster.io/fabgl-turns-your-esp32-into-a-vga-gaming-platform-c7c1f2fe0d19)
+### [ADAFRUIT - FabGL: a ESP32 VGA Controller, PS/2, Graphics Library, Game Engine + ANSI Terminal](https://blog.adafruit.com/2019/04/19/fabgl-a-esp32-vga-controller-ps-2-graphics-library-game-engine-ansi-terminal-cameron_coward-hacksterio/)
