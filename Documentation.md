@@ -1,3 +1,3 @@
 ### Doxygen generated documentation is here:
 
-[www.fabgl.org](http://www.fabgl.org)
+[www.fabglib.org](http://www.fabglib.org)
