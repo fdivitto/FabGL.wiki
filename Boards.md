@@ -3,3 +3,7 @@
 This board has two PS/2 ports (mouse and keyboard), a VGA out with 64 colours, an Audio out (line and speaker) and an additional UART. Pins configuration is the same of FabGL default.
 
 ![](http://www.fabglib.org/images/TTGA-VGA32-1-2.jpg)
+
+### [FabGL-LolinD32](https://easyeda.com/mcuadros/fabgl-lolind32)
+
+![](http://www.fabglib.org/images/FabGL-LolinD32.jpg)
