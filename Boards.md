@@ -7,3 +7,9 @@ This board has two PS/2 ports (mouse and keyboard), a VGA out with 64 colours, a
 ### [FabGL-LolinD32](https://easyeda.com/mcuadros/fabgl-lolind32)
 
 ![](http://www.fabglib.org/images/FabGL-LolinD32.jpg)
+
+### [mruby-esp32-narya](https://github.com/kishima/mruby-esp32-narya)
+
+board for ESP32-WROVER-B and a binding for mruby
+
+![](http://www.fabglib.org/images/mruby-esp32-narya.jpeg)
