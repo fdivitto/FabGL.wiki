@@ -7,3 +7,5 @@
 * ### [ADAFRUIT - FabGL: a ESP32 VGA Controller, PS/2, Graphics Library, Game Engine + ANSI Terminal](https://blog.adafruit.com/2019/04/19/fabgl-a-esp32-vga-controller-ps-2-graphics-library-game-engine-ansi-terminal-cameron_coward-hacksterio/)
 
 * ### [ArduBadge FabGL](https://www.ardu-badge.com/FabGL)
+
+* ### [ESP32 Basic PC With VGA Output](https://www.instructables.com/id/ESP32-Basic-PC-With-VGA-Output)
