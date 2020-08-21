@@ -1,3 +1,5 @@
+* ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
+
 * ### [HACKADAY - ESP32 gets advance windowed apps using this VGA GUI library](https://hackaday.com/2019/07/08/esp32-gets-advance-windowed-apps-using-this-vga-gui-library/)
 
 * ### [HACKADAY - FabGL has everything you need to write games for the ESP32](https://hackaday.com/2019/04/17/fabgl-has-everything-you-need-to-write-games-for-the-esp32/)
