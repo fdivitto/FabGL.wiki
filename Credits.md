@@ -1,5 +1,5 @@
 # PCBWay
-Thanks to [PCBWay](https://www.pcbway.com) for providing excellent quality printed circuit boards for the FabGL Development board.
+Thanks to [PCBWay](https://www.pcbway.com) for providing excellent quality printed circuit boards which allowed to quickly build the FabGL Development board.
 
 # Lance Ewing
 Thanks to Lance Ewing for incredible 6561 Die Shot Reversing Explorations that allowed implementation of VIC6561 noise generator (VIC20 emulation).
