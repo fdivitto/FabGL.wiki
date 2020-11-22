@@ -7,3 +7,6 @@ Thanks to Lance Ewing for incredible 6561 Die Shot Reversing Explorations that a
 [Forum](http://sleepingelephant.com/ipw-web/bulletin/bb/viewtopic.php?f=11&t=8733&fbclid=IwAR16x6OMMb670bA2ZtYcbB0Zat_X-oHNB0NxxYigPffXa8G_InSIoNAEiPU)
 
 [website](https://sites.google.com/site/mos6561vic/)
+
+# Francesco Sblendorio (GORILLA.COM)
+[CP/M Gorilla](https://github.com/sblendorio/gorilla-cpm)
