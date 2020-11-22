@@ -1,5 +1,7 @@
 # PCBWay
-Thanks to [PCBWay](https://www.pcbway.com) for providing excellent quality printed circuit boards which allowed to quickly build the [FabGL Development Board](https://www.tindie.com/products/fabgl/fabgl-development-board/).
+Thanks to [PCBWay](https://www.pcbway.com) for providing excellent quality printed circuit boards which allowed to quickly build the [FabGL Development Board](https://www.tindie.com/products/fabgl/fabgl-development-board/). And also for $20 discount when ordering PCBs for the project.
+
+[How to order from PCBWay](https://github.com/IgrikXD/Easy-SDR/blob/dev/Useful%20info/How%20to%20order%20from%20PCBWay.md)
 
 # Lance Ewing
 Thanks to Lance Ewing for incredible 6561 Die Shot Reversing Explorations that allowed implementation of VIC6561 noise generator (VIC20 emulation).
