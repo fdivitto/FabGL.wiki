@@ -1,0 +1,17 @@
+* ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
+
+
+
+* ### [Lilygo TTGO VGA32 Controller Unbox and Example Sketches](https://www.youtube.com/watch?v=jQw44-v6kv4)
+
+* ### [zx spectrum screen loader and slideshow](https://www.youtube.com/watch?v=4CiVkBaFn2w)
+
+* ### [ESP32 - FabGL - Network Terminal](https://www.youtube.com/watch?v=4Fh257j3USw)
+
+* ### [Gameboy port emulator in ESP32 FABGL](https://www.youtube.com/watch?v=AbctXNDx3CU)
+
+* ### [ESP32 VGA Card Running Space Invaders](https://www.youtube.com/watch?v=RuGWCMFNtms)
+
+* ### [ESP32 VGA PC running BASIC](https://www.youtube.com/watch?v=HaO_yZFYG1Q)
+
+* ### [Miami vic Intro in ESP32 VIC20 emulator](https://www.youtube.com/watch?v=F-chODbs-oo)
