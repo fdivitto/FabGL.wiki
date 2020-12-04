@@ -1,3 +1,8 @@
+# Carles Oriol
+Thanks to [Carles Oriol](https://github.com/carlesoriol) for Spanish layout and dead keys implementations.
+
+Thanks also for ClassicRacer, DirectVGA_ElMuro and Songs examples
+
 # PCBWay
 Thanks to [PCBWay](https://www.pcbway.com) for providing excellent quality printed circuit boards which allowed to quickly build the [FabGL Development Board](https://www.tindie.com/products/fabgl/fabgl-development-board/). And also for $20 discount when ordering PCBs for the project.
 
