@@ -1,5 +1,7 @@
 ## A collection of applications using the FabGL library.
 
+[ESP32 Gameboy emulator](https://github.com/rpsubc8/esp32gameboy)
+
 [ZX Spectrum screen loader for FabGL devices](https://github.com/carlesoriol/fabgl_zxloader)
 
 [El Muro - 8 bits or less classic breakout for FabGL](https://github.com/carlesoriol/fabgl_elmuro)
