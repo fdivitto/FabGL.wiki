@@ -1,6 +1,8 @@
 
 [Documentation](http://www.fabgl.com)
 
+[Releases](https://github.com/fdivitto/FabGL/releases)
+
 [Boards on Tindie store](https://www.tindie.com/stores/fabgl/)
 
 [Users Boards](https://github.com/fdivitto/FabGL/wiki/Boards)
