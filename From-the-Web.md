@@ -1,4 +1,4 @@
-* ### [A book/tutorial how use MultitaskingCPM FabGL example](https://ringzer0.training/retrozer0/retrozer0-handbook.pdf)
+* ### [A book/tutorial how to use MultitaskingCPM FabGL example](https://ringzer0.training/retrozer0/retrozer0-handbook.pdf)
 
 * ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
 
