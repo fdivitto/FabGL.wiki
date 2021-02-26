@@ -1,3 +1,5 @@
+* ### [A book/tutorial how use MultitaskingCPM FabGL example](https://ringzer0.training/retrozer0/retrozer0-handbook.pdf)
+
 * ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
 
 * ### [HACKADAY - ESP32 gets advance windowed apps using this VGA GUI library](https://hackaday.com/2019/07/08/esp32-gets-advance-windowed-apps-using-this-vga-gui-library/)
