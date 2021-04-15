@@ -1,6 +1,6 @@
+* ### [https://www.youtube.com/watch?v=LOhmlOyUw4w](https://www.youtube.com/watch?v=LOhmlOyUw4w)
+
 * ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
-
-
 
 * ### [Lilygo TTGO VGA32 Controller Unbox and Example Sketches](https://www.youtube.com/watch?v=jQw44-v6kv4)
 
