@@ -1,4 +1,4 @@
-* ### [https://www.youtube.com/watch?v=LOhmlOyUw4w](https://www.youtube.com/watch?v=LOhmlOyUw4w)
+* ### [How to use any VGA monitor as a serial terminal with VGA32 and FabGL (featuring IMSAI 8080)](https://www.youtube.com/watch?v=LOhmlOyUw4w)
 
 * ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
 
