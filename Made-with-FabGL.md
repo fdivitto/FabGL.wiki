@@ -1,5 +1,7 @@
 ## A collection of applications using the FabGL library.
 
+[PocketTRS](https://github.com/apuder/PocketTRS)
+
 [ESP32 Gameboy emulator](https://github.com/rpsubc8/esp32gameboy)
 
 [ZX Spectrum screen loader for FabGL devices](https://github.com/carlesoriol/fabgl_zxloader)
