@@ -1,6 +1,6 @@
 ## A collection of applications using the FabGL library.
 
-[Zork on ESP32 with VGA, PS2 and SD](https://www.hackster.io/talofer99/zork-on-esp32-with-vga-ps2-and-sd-171fae) see also [Hackster article](https://www.hackster.io/news/tal-ofer-s-arduino-sketch-turns-an-espressif-esp32-into-a-standalone-z-machine-for-zork-41ffb2ff3db5?fbclid=IwAR3lcEEHxzJ3FF1ingHFFrZ1LHK1EzAU74Q-RO0k9srum4ibHxOZjDmki64) and github (sources)[https://github.com/talofer99/AZIP_ESP32]
+[Zork on ESP32 with VGA, PS2 and SD](https://www.hackster.io/talofer99/zork-on-esp32-with-vga-ps2-and-sd-171fae) see also [Hackster article](https://www.hackster.io/news/tal-ofer-s-arduino-sketch-turns-an-espressif-esp32-into-a-standalone-z-machine-for-zork-41ffb2ff3db5?fbclid=IwAR3lcEEHxzJ3FF1ingHFFrZ1LHK1EzAU74Q-RO0k9srum4ibHxOZjDmki64) and github [sources](https://github.com/talofer99/AZIP_ESP32)
 
 [PocketTRS](https://github.com/apuder/PocketTRS)
 
