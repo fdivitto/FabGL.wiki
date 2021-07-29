@@ -1,6 +1,11 @@
+
+* ### [TOMSHARDWARE - $10 Microcontroller Emulates Retro IBM PC](https://www.tomshardware.com/news/pc-on-a-microcontroller)
+
+* ### [HACKADAY - EMULATING THE IBM PC ON AN ESP32 ](https://hackaday.com/2021/07/28/emulating-the-ibm-pc-on-an-esp32/)
+
 * ### [A book/tutorial how to use MultitaskingCPM FabGL example](https://ringzer0.training/retrozer0/retrozer0-handbook.pdf)
 
-* ### [ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
+* ### [HACKADAY - ESP32 ALTAIR EMULATOR GETS SPLIT PERSONALITY](https://hackaday.com/2020/08/20/esp32-altair-emulator-gets-split-personality/)
 
 * ### [HACKADAY - ESP32 gets advance windowed apps using this VGA GUI library](https://hackaday.com/2019/07/08/esp32-gets-advance-windowed-apps-using-this-vga-gui-library/)
 
