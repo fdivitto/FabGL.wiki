@@ -1,6 +1,25 @@
-### [FabGL Development Board with micro SD](https://www.tindie.com/products/fabgl/fabgl-development-board/)
+### [FabGL Development Board with I/O Extender and PSRAM](https://www.tindie.com/products/24612/)
+#### Features:
+- **WROVER-E** based with **16MB Flash** and **4MB PSRAM**
+- **VGA** video output
+- **Audio** output (line level)
+- **PS/2 Mouse** and **Keyboard** inputs
+- **Micro SD** socket
+- I/O extender with **16 GPIOs** (3.3V max voltage, MCP23S17 based)
+- firmware upload up to 460800 bps (uses CH340C USB-Serial chip)
 
-![](http://www.fabglib.org/images/fabgldevboard.png)
+Supports all FabGL applications, including the PC Emulator: now you can program your I/O pins using GWBasic or QBASIC under MSDOS!!
+
+Compatible with [LEDs and Buttons board](https://www.tindie.com/products/24613/)
+
+[Purchasing this board](https://www.tindie.com/products/24612/) you support the FabGL project!
+
+Examples with pluggable LEDs and Buttons board:
+- [Video Example 1](https://www.youtube.com/watch?v=O9AP4vZHfjI)
+- [Video Example 2](https://www.youtube.com/watch?v=JrENR8zDtyU)
+
+
+![](http://www.fabglib.org/images/devboard3v3.JPG)
 
 
 
