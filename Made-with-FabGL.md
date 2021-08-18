@@ -1,5 +1,7 @@
 ## A collection of applications using the FabGL library.
 
+[The Mandelbaum Set - Microsoft BASIC, with escape sequences](https://automatico.freevar.com/index.php/z80-mbc2/esp32/)
+
 [RunCPM on the Lilygo TTGO VGA32 v1.4](https://lehwalder.wordpress.com/2021/04/07/runcpm-on-the-lilygo-ttgo-vga32-v1-4/?fbclid=IwAR2fIwQdOF2PQqFUxriAcD-zL8OsXcsgdt2INaEVbddRDX6wQDZmuAS0-70)
 
 [Zork on ESP32 with VGA, PS2 and SD](https://www.hackster.io/talofer99/zork-on-esp32-with-vga-ps2-and-sd-171fae) see also [Hackster article](https://www.hackster.io/news/tal-ofer-s-arduino-sketch-turns-an-espressif-esp32-into-a-standalone-z-machine-for-zork-41ffb2ff3db5?fbclid=IwAR3lcEEHxzJ3FF1ingHFFrZ1LHK1EzAU74Q-RO0k9srum4ibHxOZjDmki64) and github [sources](https://github.com/talofer99/AZIP_ESP32)
