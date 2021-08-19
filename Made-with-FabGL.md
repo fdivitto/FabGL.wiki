@@ -1,6 +1,6 @@
 ## A collection of applications using the FabGL library.
 
-[The Mandelbaum Set - Microsoft BASIC, with escape sequences](https://automatico.freevar.com/index.php/z80-mbc2/esp32/)
+[The Mandelbaum Set - Microsoft BASIC, with escape sequences](https://automatico.freevar.com/index.php/z80-mbc2/esp32/basic/) - [Hi-tech C version](https://automatico.freevar.com/index.php/z80-mbc2/esp32/c/)
 
 [RunCPM on the Lilygo TTGO VGA32 v1.4](https://lehwalder.wordpress.com/2021/04/07/runcpm-on-the-lilygo-ttgo-vga32-v1-4/?fbclid=IwAR2fIwQdOF2PQqFUxriAcD-zL8OsXcsgdt2INaEVbddRDX6wQDZmuAS0-70)
 
