@@ -1,3 +1,7 @@
+# Metaf - Sale and Rent Electronic Equipments
+Thanks to [Metaf](https://www.metaf.com/en/) for the help with composite pattern generator
+
+
 # Carles Oriol
 Thanks to [Carles Oriol](https://github.com/carlesoriol) for Spanish layout and dead keys implementations.
 
