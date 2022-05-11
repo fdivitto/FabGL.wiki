@@ -1,3 +1,22 @@
+### [FabGL Serial Terminal - TTL and RS232](https://www.tindie.com/products/26801/)
+#### Features:
+
+- Supports following terminal types: **ANSI, VTxxx, ADM 3A, ADM 31, Hazelttine 1500, Osborne, Kaypro ant VT52**.
+- USA, English, German, Italian, Spanish, French, Belgian and Norwegian keyboard layouts.
+- **TTL (5V)** serial port.
+- **RS232** serial port (TX, RX, RTS, CTS)
+- Two PS/2 ports for **Keyboard** and **Mouse**.
+- One **VGA** output, up to 64 colors.
+- One **audio** out (line level, not amplified).
+- **Power-only USB** port: can power a Z80 board, like the MBC2.
+- Bottom 8 PINs connector, with RX, TX, GND, 5V signals (compatible with **MBC2-Z80** board).
+- Upper 8 PINs connector 6 GPIOs (3.3V volts).
+- **Preprogrammed** with FabGL Serial Terminal, but reprogrammable with any compatible FabGL program (requires Programmer - see Add-ons)
+
+
+![IMG_6613](https://user-images.githubusercontent.com/9754506/167946712-8bac3b5c-a7d8-4ec8-b7c5-901f276b9cac.JPG)
+
+
 ### [FabGL Development Board with I/O Extender and PSRAM](https://www.tindie.com/products/24612/)
 #### Features:
 - **WROVER-E** based with **16MB Flash** and **4MB PSRAM**
