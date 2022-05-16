@@ -13,6 +13,8 @@
 - Upper 8 PINs connector 6 GPIOs (3.3V volts).
 - **Preprogrammed** with FabGL Serial Terminal, but reprogrammable with any compatible FabGL program (requires Programmer - see Add-ons)
 
+[Read the hackster.io article](https://www.hackster.io/news/fabrizio-di-vittorio-s-fabgl-project-gets-a-serial-terminal-board-with-ttl-and-rs232-connectivity-15465c850f07?fbclid=IwAR2BGnXz1ZUlOEwBWrsc3Yg-DZyMgqnQTEm7yXyY4VR1dlFMIIXNcYoOU6s)
+
 
 ![IMG_6613](https://user-images.githubusercontent.com/9754506/167946712-8bac3b5c-a7d8-4ec8-b7c5-901f276b9cac.JPG)
 
