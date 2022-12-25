@@ -1,3 +1,5 @@
+* ### [Bonus - Smallest Dos Computer](https://www.youtube.com/watch?v=pnJf-bvSfHw)
+
 * ### [ESP-32 IBM PC / Windows on a Micro Controller?](https://www.youtube.com/watch?v=56SvxxWzKhA)
 
 * ### [Volos Projects - TTGO VGA32 (ESP32)](https://www.youtube.com/watch?v=-ewkBGOnL1k)
