@@ -1,3 +1,5 @@
+* ### [ADAFRUIT - FabGL makes an ESP32 an entire usable computer](https://blog.adafruit.com/2023/02/24/fabgl-makes-an-esp32-an-entire-usable-computer-esp32-emulation-vintagecomputing/)
+
 
 * ### [TOMSHARDWARE - $10 Microcontroller Emulates Retro IBM PC](https://www.tomshardware.com/news/pc-on-a-microcontroller)
 
