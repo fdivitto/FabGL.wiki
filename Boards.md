@@ -1,3 +1,22 @@
+### [ESP32-SBC-FabGL](https://www.olimex.com/Products/Retro-Computers/ESP32-SBC-FabGL/open-source-hardware)
+#### Features:
+
+- ESP32-WROVER-E module with 4MB Flash 8MB PSRAM
+- VGA connector
+- PS2 keyboard connector
+- PS2 mouse connector
+- Micro SD card
+- USB-C for power and programming/debug
+- Buzzer
+- Audio 3.5 mm connector
+- UEXT connector with SPI, UART, I2C
+- AccessBus connector
+- LCD hat connector
+- Dimensions: (104x64)mm ~ (4.1x2.5)"
+
+![FabGL-1w](https://github.com/user-attachments/assets/ea5a9945-1495-49a1-b18d-9b9977b28bd6)
+
+
 ### [FabGL Serial Terminal - TTL and RS232](https://www.tindie.com/products/26801/)
 #### Features:
 
